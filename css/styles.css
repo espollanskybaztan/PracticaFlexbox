@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.bodyhome {
+  background-image: url("../img/bg-body.png");
+  font-family: Arial, sans-serif;
+}
+
+.superior {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 20px;
+}
+
+.usuarios {
+  display: flex;
+  list-style: none;
+}
+
+.usuarios li {
+  margin-left: 15px;
+}
+
+.usuarios a {
+  text-decoration: none;
+  color: black;
+}
+
+.contenedor-logo {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.logo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  width: 1000px;
+  padding: 12px 0;
+}
+
+.navegador a {
+  display: block;
+  padding: 12px 18px;
+  margin: 0 5px;
+  text-decoration: none;
+  color: white;
+  background: rgb(61, 54, 54);
+  width: 158px;
+  text-align: center;
+}
+
+.banner {
+  width: 100%;
+  display: block;
+  margin: 20px 0;
+}
+
+.contenedor {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+.tarjetas {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  width: 100%;
+}
+
+.misma {
+  width: 32%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.imagen {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.misma h2 {
+  margin-bottom: 8px;
+}
+
+.misma p {
+  margin-bottom: 12px;
+}
+
+.ver {
+  background-color: rgb(61, 54, 54);
+  text-decoration: none;
+  color: white;
+  padding: 8px 12px;
+  align-self: flex-start;
+}
+
+.pie {
+  margin: 30px 0;
+  display: flex;
+  justify-content: center;
+  background-color: red;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  padding: 15px 0;
+}
+
+.pie ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+
+.pie a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
